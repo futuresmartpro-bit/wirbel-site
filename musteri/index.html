@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Müşteri alanı · Wirbel by Futuresmart</title>
+<link rel="icon" href="/wirbel_logo_96.webp">
+<style>
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(/fonts/barlow-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(/fonts/barlow-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(/fonts/barlow-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(/fonts/barlow-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(/fonts/barlow-condensed-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(/fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+:root{--lacivert:#033246;--murekkep:#1B232B;--gri:#5D6A72;--cizgi:#B9C0BD;--pano:#E3E6E2;--sac:#F4F5F3;--sari:#F2A900;--bordo:#7A3848}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:16px/1.5 "Barlow",system-ui,sans-serif;color:var(--murekkep);background:var(--lacivert)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#giris{min-height:100%;display:grid;place-items:center;padding:24px;background:
+  linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/28px 28px,
+  linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/28px 28px,var(--lacivert)}
+.kart{width:min(420px,100%);background:var(--sac);border-radius:14px;padding:30px 28px 24px;box-shadow:0 18px 50px -20px rgba(0,0,0,.6)}
+.kart img{display:block;width:86px;height:auto;margin:0 0 14px}
+h1{margin:0;font:700 34px/1.05 "Barlow Condensed",sans-serif;color:var(--lacivert)}
+.alt{margin:6px 0 20px;color:var(--gri);font-size:15px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px;color:var(--lacivert)}
+.alan{position:relative}
+input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--cizgi);border-radius:9px;background:#fff;color:var(--murekkep)}
+input:focus{outline:none;border-color:var(--lacivert);box-shadow:0 0 0 3px rgba(3,50,70,.15)}
+.goz{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--gri);font:600 13px "Barlow",sans-serif;padding:8px;cursor:pointer;min-height:40px}
+button.git{margin-top:20px;width:100%;min-height:48px;border:0;border-radius:9px;background:var(--sari);color:var(--lacivert);font:700 20px "Barlow Condensed",sans-serif;letter-spacing:.02em;cursor:pointer}
+button.git:disabled{opacity:.7;cursor:wait}
+button:focus-visible,.goz:focus-visible{outline:2px solid var(--lacivert);outline-offset:2px}
+.hata{min-height:22px;margin:10px 0 0;color:var(--bordo);font-weight:600;font-size:14px}
+.not{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--pano);font-size:13px;color:var(--gri)}
+.not a{color:var(--lacivert)}
+#sunum{display:none;position:fixed;inset:0;flex-direction:column;background:#1b1d19}
+#sunum.acik{display:flex}
+.bar{flex:none;height:44px;display:flex;align-items:center;gap:12px;padding:0 10px 0 12px;background:var(--lacivert);color:#fff}
+.bar img{width:30px;height:auto}
+.bar b{font:700 18px/1 "Barlow Condensed",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar span{color:#c6d3d8;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar button{margin-left:auto;flex:none;min-height:34px;padding:4px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 14px "Barlow",sans-serif;cursor:pointer}
+iframe{flex:1;width:100%;border:0;display:block}
+@media (max-width:560px){.bar span{display:none}}
+</style>
+</head>
+<body>
+<main id="giris">
+  <form class="kart" id="form" autocomplete="on">
+    <img src="/wirbel_logo.webp" alt="Wirbel by Futuresmart" width="258" height="240">
+    <h1>Müşteri alanı</h1>
+    <p class="alt">Size özel hazırlanan proje sunumunu görmek için kullanıcı adınızı ve şifrenizi girin.</p>
+    <label for="k">Kullanıcı adı</label>
+    <input id="k" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+    <label for="s">Şifre</label>
+    <div class="alan"><input id="s" name="password" type="password" autocomplete="current-password" required><button type="button" class="goz" id="goz" aria-label="Şifreyi göster">Göster</button></div>
+    <button class="git" id="git" type="submit">Giriş</button>
+    <p class="hata" id="hata" role="alert"></p>
+    <p class="not">Bilgilerinizi kaybettiyseniz bize ulaşın: 0544 774 75 85 · <a href="https://www.wirbel.com.tr/">www.wirbel.com.tr</a></p>
+  </form>
+</main>
+<div id="sunum">
+  <div class="bar"><img src="/wirbel_logo_96.webp" alt=""><b id="baslik">Proje sunumu</b><span>Wirbel by Futuresmart · www.wirbel.com.tr</span><button id="cik" type="button">Çıkış</button></div>
+  <iframe id="cer" title="Proje sunumu" allow="fullscreen" allowfullscreen></iframe>
+</div>
+<script>
+{
+const $=s=>document.getElementById(s),enc=new TextEncoder();
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const norm=u=>u.trim().normalize('NFC').toLowerCase();
+async function ac(u,p){
+  const id=hex(await crypto.subtle.digest('SHA-256',enc.encode('wirbel-musteri|'+u))).slice(0,32);
+  const r=await fetch('d/'+id+'.json',{cache:'no-store'});if(!r.ok)throw new Error('yok');
+  const j=await r.json();
+  const ana=await crypto.subtle.importKey('raw',enc.encode(u+'\n'+p),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(j.s),iterations:j.it,hash:'SHA-256'},ana,{name:'AES-GCM',length:256},false,['decrypt']);
+  const acik=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(j.i)},key,b64(j.d));
+  const txt=await new Response(new Blob([acik]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  return JSON.parse(txt);
+}
+$('goz').onclick=()=>{const s=$('s'),g=s.type==='password';s.type=g?'text':'password';$('goz').textContent=g?'Gizle':'Göster';$('goz').setAttribute('aria-label',g?'Şifreyi gizle':'Şifreyi göster')};
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();$('hata').textContent='';
+  if(!window.crypto?.subtle||!window.DecompressionStream){$('hata').textContent='Tarayıcınız desteklemiyor; Chrome, Edge ya da Safari’nin güncel sürümünü kullanın.';return}
+  const b=$('git');b.disabled=true;b.textContent='Kontrol ediliyor…';
+  try{
+    const v=await ac(norm($('k').value),$('s').value);
+    $('baslik').textContent=v.baslik||'Proje sunumu';document.title=(v.baslik||'Proje sunumu')+' · Wirbel';
+    $('cer').srcdoc=v.html;$('giris').style.display='none';$('sunum').classList.add('acik');
+  }catch(err){$('hata').textContent='Kullanıcı adı veya şifre hatalı.'}
+  b.disabled=false;b.textContent='Giriş';
+});
+$('cik').onclick=()=>{$('cer').srcdoc='';$('sunum').classList.remove('acik');$('giris').style.display='';$('s').value='';document.title='Müşteri alanı · Wirbel by Futuresmart'};
+}
+</script>
+</body>
+</html>
